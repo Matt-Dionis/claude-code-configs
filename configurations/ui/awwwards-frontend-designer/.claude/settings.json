@@ -1,0 +1,61 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run dev:*)",
+      "Bash(npm run build:*)",
+      "Bash(npm run lint:*)",
+      "Bash(npx prettier:*)",
+      "Bash(npx eslint:*)",
+      "Bash(open:*)",
+      "Write(src/**/*)",
+      "Write(app/**/*)",
+      "Write(components/**/*)",
+      "Write(styles/**/*)",
+      "Write(public/**/*)",
+      "Read(package.json)",
+      "Read(tailwind.config.js)",
+      "Read(tsconfig.json)",
+      "Edit(*.css)",
+      "Edit(*.tsx)",
+      "Edit(*.ts)"
+    ],
+    "deny": [
+      "Read(.env.production)",
+      "Read(.env.local)",
+      "Write(.env)",
+      "Bash(rm -rf:*)",
+      "Bash(npm publish:*)",
+      "Read(node_modules/**)",
+      "Write(node_modules/**)"
+    ]
+  },
+  "env": {
+    "NODE_ENV": "development"
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "npx prettier --write",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "echo '🏆 Awwwards Designer | $(basename $(pwd))'"
+  },
+  "_metadata": {
+    "name": "awwwards-frontend-designer",
+    "version": "1.0.0",
+    "category": "ui",
+    "generated": "2024-12-19",
+    "generator": "manual",
+    "note": "Premium frontend design configuration based on 60 Awwwards winners analysis"
+  }
+}

@@ -182,6 +182,24 @@ export class ConfigRegistry {
           { title: 'Dark Mode Implementation', mergeable: true, priority: 7 },
         ],
       },
+      {
+        id: 'awwwards-frontend-designer',
+        name: 'Awwwards Frontend Designer',
+        description: 'Premium frontend design configuration based on analysis of 60 Awwwards winners',
+        version: '1.0.0',
+        category: 'ui',
+        path: path.join(this.configsPath, 'ui', 'awwwards-frontend-designer'),
+        priority: 9,
+        sections: [
+          { title: 'Core Principles', mergeable: false, priority: 15 },
+          { title: 'Typography Hierarchy', mergeable: false, priority: 14 },
+          { title: 'Spacing Scale', mergeable: false, priority: 13 },
+          { title: 'Module.css Constraints', mergeable: false, priority: 12 },
+          { title: 'Workflow', mergeable: true, priority: 10 },
+          { title: 'Commands', mergeable: true, priority: 8 },
+          { title: 'Critical Prohibitions', mergeable: false, priority: 11 },
+        ],
+      },
     ];
 
     // Validate configs before registering

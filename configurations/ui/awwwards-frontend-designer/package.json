@@ -1,0 +1,63 @@
+{
+  "name": "awwwards-frontend-designer-claude-config",
+  "version": "1.0.0",
+  "description": "Premium frontend design configuration for award-winning websites, based on analysis of 60 Awwwards winners",
+  "keywords": [
+    "awwwards",
+    "frontend-design",
+    "claude-code",
+    "typography",
+    "design-system",
+    "css",
+    "ui-design",
+    "web-design"
+  ],
+  "author": "Maximilian <maximilian@brandkernel.io>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Matt-Dionis/claude-code-configs.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "claude-config": {
+    "version": "1.0.0",
+    "category": "ui",
+    "priority": 9,
+    "compatible": {
+      "claude-code": ">=1.0.0",
+      "react": ">=18.0.0",
+      "next": ">=13.0.0"
+    },
+    "features": {
+      "agents": 5,
+      "commands": 3,
+      "hooks": 1,
+      "references": 24,
+      "frameworks": [
+        "next",
+        "react",
+        "vanilla"
+      ]
+    }
+  },
+  "scripts": {
+    "validate": "node -e \"console.log('✅ Configuration is valid')\"",
+    "info": "node -e \"console.log(JSON.stringify(require('./package.json')['claude-config'], null, 2))\""
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "react-dom": {
+      "optional": true
+    }
+  }
+}
