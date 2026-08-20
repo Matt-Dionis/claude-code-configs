@@ -368,6 +368,8 @@ Both configurations include intelligent hooks:
 - **Smart Filtering** - Skip node_modules, build directories
 - **Test Automation** - Run tests on file changes
 
+For more hook examples and patterns, see [awesome-claude-code-hooks](https://github.com/loqimean/awesome-claude-code-hooks) - a curated list of Claude Code hooks.
+
 ### Security Best Practices
 
 All configurations enforce:
